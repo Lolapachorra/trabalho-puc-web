@@ -4,77 +4,125 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Acessorios - PetShop Amigo Fiel</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <!-- Header -->
     <header>
-        <h1>PetShop Amigo Fiel</h1>
-        <p>Cuidando do seu pet com amor e carinho!</p>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="acessorios.html">Acessorios</a></li>
-                <li><a href="racoes.html">Racoes</a></li>
-                <li><a href="higiene.html">Higiene e Limpeza</a></li>
-                <li><a href="servicos.html">Servicos</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <h1>PetShop Amigo Fiel</h1>
+            <p>Cuidando do seu pet com amor e carinho!</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="acessorios.html">Acessorios</a></li>
+                    <li><a href="racoes.html">Racoes</a></li>
+                    <li><a href="higiene.html">Higiene e Limpeza</a></li>
+                    <li><a href="servicos.html">Servicos</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="agendamento.html">Agendamento</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <!-- Main Content -->
+    <main class="container">
         <h2>Acessorios para seu Pet</h2>
-        <p>Confira nossa selecao de acessorios para deixar seu pet ainda mais feliz e confortavel!</p>
+        <p class="lead">Confira nossa selecao de acessorios para deixar seu pet ainda mais feliz e confortavel!</p>
 
-        <section>
-            <h3>Produto 1: Cama Macia para Caes</h3>
-            <img src="https://tse1.mm.bing.net/th/id/OIP.EzlEuQVUTuwhNeGZVs2UpgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cama Macia para Caes" width="300" height="200">
-            <p><strong>Descricao:</strong> Cama macia e confortavel, ideal para caes de pequeno e medio porte. Confeccionada com tecido resistente e enchimento de espuma de alta qualidade. Proporciona um sono tranquilo e reparador para seu pet.</p>
-            <p><strong>Tamanhos disponiveis:</strong> P, M, G</p>
-            <p><strong>Cores:</strong> Azul, Rosa, Cinza</p>
-            <p><strong>Valor:</strong> R$ 89,90</p>
-        </section>
+        <!-- Produtos em Grid -->
+        <div class="row mt-4">
+            <!-- Produto 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.EzlEuQVUTuwhNeGZVs2UpgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Cama macia e confortavel para caes de pequeno e medio porte em cores variadas">
+                    <div class="card-body">
+                        <h5 class="card-title">Cama Macia para Caes</h5>
+                        <p class="card-text">Cama macia e confortavel, ideal para caes de pequeno e medio porte. Confeccionada com tecido resistente e enchimento de espuma de alta qualidade.</p>
+                        <ul class="list-unstyled">
+                            <li><strong>Tamanhos:</strong> P, M, G</li>
+                            <li><strong>Cores:</strong> Azul, Rosa, Cinza</li>
+                        </ul>
+                        <p class="product-price">R$ 89,90</p>
+                    </div>
+                </div>
+            </div>
 
-        <hr>
+            <!-- Produto 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.edsMA2kTCwfd1fUI5WzEowHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Brinquedo mordedor de borracha em formato de osso para exercitar mandibula de caes">
+                    <div class="card-body">
+                        <h5 class="card-title">Brinquedo Mordedor de Borracha</h5>
+                        <p class="card-text">Brinquedo mordedor em formato de osso, feito de borracha natural resistente. Perfeito para exercitar a mandibula do seu cao e ajudar na limpeza dos dentes.</p>
+                        <ul class="list-unstyled">
+                            <li><strong>Tamanhos:</strong> Pequeno, Grande</li>
+                            <li><strong>Cores:</strong> Verde, Laranja, Roxo</li>
+                        </ul>
+                        <p class="product-price">R$ 24,90</p>
+                    </div>
+                </div>
+            </div>
 
-        <section>
-            <h3>Produto 2: Brinquedo Mordedor de Borracha</h3>
-            <img src="https://tse2.mm.bing.net/th/id/OIP.edsMA2kTCwfd1fUI5WzEowHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Brinquedo Mordedor de Borracha" width="300" height="200">
-            <p><strong>Descricao:</strong> Brinquedo mordedor em formato de osso, feito de borracha natural resistente. Perfeito para exercitar a mandibula do seu cao e ajudar na limpeza dos dentes. Produto atoxico e seguro.</p>
-            <p><strong>Tamanhos disponiveis:</strong> Pequeno, Grande</p>
-            <p><strong>Cores:</strong> Verde, Laranja, Roxo</p>
-            <p><strong>Valor:</strong> R$ 24,90</p>
-        </section>
+            <!-- Produto 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://cf.shopee.com.br/file/287b6f16d5ed98bbf83253b52f8bc39d" class="card-img-top" alt="Roupinha de inverno em soft para proteger pets do frio com design moderno">
+                    <div class="card-body">
+                        <h5 class="card-title">Roupinha de Inverno</h5>
+                        <p class="card-text">Roupinha quentinha de soft para proteger seu pet do frio. Design moderno e confortavel, com abertura para a coleira. Facil de vestir e lavar.</p>
+                        <ul class="list-unstyled">
+                            <li><strong>Tamanhos:</strong> PP, P, M, G</li>
+                            <li><strong>Cores:</strong> Vermelho, Azul Marinho, Preto</li>
+                        </ul>
+                        <p class="product-price">R$ 45,90</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-        <hr>
+        <hr class="my-4">
 
-        <section>
-            <h3>Produto 3: Roupinha de Inverno</h3>
-            <img src="https://cf.shopee.com.br/file/287b6f16d5ed98bbf83253b52f8bc39d" alt="Roupinha de Inverno para Pets" width="300" height="200">
-            <p><strong>Descricao:</strong> Roupinha quentinha de soft para proteger seu pet do frio. Design moderno e confortavel, com abertura para a coleira. Facil de vestir e lavar.</p>
-            <p><strong>Tamanhos disponiveis:</strong> PP, P, M, G</p>
-            <p><strong>Cores:</strong> Vermelho, Azul Marinho, Preto</p>
-            <p><strong>Valor:</strong> R$ 45,90</p>
-        </section>
+        <!-- Call to Action -->
+        <div class="text-center">
+            <p><a href="index.html" class="btn btn-primary">Voltar para a pagina inicial</a></p>
+        </div>
 
-        <hr>
-
-        <p><a href="index.html">Voltar para a pagina inicial</a></p>
     </main>
 
+    <!-- Footer -->
     <footer>
-        <hr>
-        <p>PetShop Amigo Fiel - CNPJ: 12.345.678/0001-90</p>
-        <p>Endereco: Rua dos Pets, 123 - Bairro Centro - Cidade/UF - CEP: 12345-678</p>
-        <p>Telefone: (11) 1234-5678 | E-mail: contato@petshopamigofiel.com.br</p>
-        <p>Copyright 2025 PetShop Amigo Fiel. Todos os direitos reservados.</p>
-        <nav>
-            <a href="index.html">Inicio</a> |
-            <a href="acessorios.html">Acessorios</a> |
-            <a href="racoes.html">Racoes</a> |
-            <a href="higiene.html">Higiene</a> |
-            <a href="servicos.html">Servicos</a> |
-            <a href="contato.html">Contato</a>
-        </nav>
+        <div class="container">
+            <hr>
+            <p>PetShop Amigo Fiel - CNPJ: 12.345.678/0001-90</p>
+            <p>Endereco: Rua dos Pets, 123 - Bairro Centro - Cidade/UF - CEP: 12345-678</p>
+            <p>Telefone: (11) 1234-5678 | E-mail: contato@petshopamigofiel.com.br</p>
+            <p>Copyright 2025 PetShop Amigo Fiel. Todos os direitos reservados.</p>
+            <nav>
+                <a href="index.html">Inicio</a> |
+                <a href="acessorios.html">Acessorios</a> |
+                <a href="racoes.html">Racoes</a> |
+                <a href="higiene.html">Higiene</a> |
+                <a href="servicos.html">Servicos</a> |
+                <a href="cadastro.html">Cadastro</a> |
+                <a href="agendamento.html">Agendamento</a> |
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
     </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript Customizado -->
+    <script src="js/script.js"></script>
+
 </body>
 </html>

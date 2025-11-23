@@ -4,69 +4,269 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PetShop Amigo Fiel - Inicio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <!-- Header -->
     <header>
-        <h1>PetShop Amigo Fiel</h1>
-        <p>Cuidando do seu pet com amor e carinho!</p>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="acessorios.html">Acessorios</a></li>
-                <li><a href="racoes.html">Racoes</a></li>
-                <li><a href="higiene.html">Higiene e Limpeza</a></li>
-                <li><a href="servicos.html">Servicos</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <h1>PetShop Amigo Fiel</h1>
+            <p>Cuidando do seu pet com amor e carinho!</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="acessorios.html">Acessorios</a></li>
+                    <li><a href="racoes.html">Racoes</a></li>
+                    <li><a href="higiene.html">Higiene e Limpeza</a></li>
+                    <li><a href="servicos.html">Servicos</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="agendamento.html">Agendamento</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h2>Bem-vindo ao PetShop Amigo Fiel!</h2>
+    <!-- Carrossel Bootstrap -->
+    <div id="carouselPetShop" class="carousel slide" data-bs-ride="carousel">
+        <!-- Indicadores -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselPetShop" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselPetShop" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselPetShop" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
 
-        <section>
+        <!-- Slides -->
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=1200&h=400&fit=crop" class="d-block w-100" alt="Cachorro feliz apos banho e tosa no PetShop Amigo Fiel">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Bem-vindo ao PetShop Amigo Fiel!</h2>
+                    <p>Cuidado profissional e carinhoso para o seu melhor amigo</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1200&h=400&fit=crop" class="d-block w-100" alt="Diversos produtos e acessorios para pets disponiveis na loja">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Produtos de Qualidade</h2>
+                    <p>As melhores marcas para o seu pet</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1200&h=400&fit=crop" class="d-block w-100" alt="Servicos de banho e tosa profissional com agendamento online">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Agende Online!</h2>
+                    <p>Banho e tosa com tele-busca. Praticidade para voce!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselPetShop" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselPetShop" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Proximo</span>
+        </button>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h2 class="mt-4">Bem-vindo ao PetShop Amigo Fiel!</h2>
+
+        <!-- Data e Hora Atual (funcao temporal JavaScript) -->
+        <div class="alert alert-light text-center">
+            <p class="mb-0">
+                <strong>Hoje:</strong> <span id="data-hora-atual">Carregando...</span>
+            </p>
+        </div>
+
+        <!-- Sobre Nos -->
+        <section class="fade-in">
             <h3>Sobre Nos</h3>
             <p>O PetShop Amigo Fiel e o lugar ideal para cuidar do seu pet! Oferecemos uma ampla variedade de produtos e servicos de qualidade para garantir o bem-estar e a felicidade do seu animal de estimacao.</p>
             <p>Trabalhamos com as melhores marcas do mercado e contamos com profissionais experientes e dedicados.</p>
         </section>
 
-        <section>
+        <!-- Categorias de Produtos em Cards -->
+        <section class="fade-in">
             <h3>Nossas Categorias de Produtos</h3>
-            <ul>
-                <li><a href="acessorios.html">Acessorios</a> - Roupas, brinquedos, camas e muito mais</li>
-                <li><a href="racoes.html">Racoes</a> - Alimentacao de qualidade para seu pet</li>
-                <li><a href="higiene.html">Higiene e Limpeza</a> - Produtos para manter seu pet sempre limpo</li>
-            </ul>
+            <div class="row mt-3">
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?w=400&h=200&fit=crop" class="card-img-top" alt="Acessorios variados para pets incluindo brinquedos e roupas">
+                        <div class="card-body">
+                            <h5 class="card-title">Acessorios</h5>
+                            <p class="card-text">Roupas, brinquedos, camas e muito mais para deixar seu pet confortavel e feliz.</p>
+                            <a href="acessorios.html" class="btn btn-primary">Ver Produtos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400&h=200&fit=crop" class="card-img-top" alt="Racoes premium e super premium para caes e gatos">
+                        <div class="card-body">
+                            <h5 class="card-title">Racoes</h5>
+                            <p class="card-text">Alimentacao de qualidade premium e super premium para nutrir seu pet.</p>
+                            <a href="racoes.html" class="btn btn-primary">Ver Produtos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400&h=200&fit=crop" class="card-img-top" alt="Produtos de higiene e limpeza para manutencao da saude do pet">
+                        <div class="card-body">
+                            <h5 class="card-title">Higiene e Limpeza</h5>
+                            <p class="card-text">Produtos para manter seu pet sempre limpo, saudavel e cheiroso.</p>
+                            <a href="higiene.html" class="btn btn-primary">Ver Produtos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section>
+        <!-- Nossos Servicos -->
+        <section class="fade-in">
             <h3>Nossos Servicos</h3>
-            <p>Oferecemos servicos profissionais de banho e tosa, com opcao de tele-busca para sua comodidade.</p>
-            <p><a href="servicos.html">Conheca nossos servicos</a></p>
+            <div class="row mt-3">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Banho e Tosa Profissional</h5>
+                            <p class="card-text">Servicos completos de banho e tosa realizados por profissionais experientes e carinhosos.</p>
+                            <ul>
+                                <li>Banho com produtos premium</li>
+                                <li>Tosa higienica ou estetica</li>
+                                <li>Corte de unhas e limpeza de ouvidos</li>
+                                <li>Hidratacao e perfumacao</li>
+                            </ul>
+                            <a href="servicos.html" class="btn btn-success">Ver Detalhes</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Tele-busca</h5>
+                            <p class="card-text">Praticidade total! Buscamos e entregamos seu pet em casa apos o servico.</p>
+                            <ul>
+                                <li>Busca e entrega em domicilio</li>
+                                <li>Raio de atendimento de 10km</li>
+                                <li>Transporte seguro e confortavel</li>
+                                <li>Agendamento facil e rapido</li>
+                            </ul>
+                            <a href="agendamento.html" class="btn btn-warning">Agendar Agora</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h3>Horario de Funcionamento</h3>
-            <p>Segunda a Sexta: 8h as 18h</p>
-            <p>Sabado: 8h as 14h</p>
-            <p>Domingo: Fechado</p>
+        <!-- Call to Action -->
+        <section class="fade-in">
+            <div class="alert alert-primary text-center">
+                <h4>Ainda nao e cliente?</h4>
+                <p>Cadastre-se agora e aproveite nossos servicos!</p>
+                <a href="cadastro.html" class="btn btn-primary btn-lg">Cadastrar Agora</a>
+            </div>
         </section>
+
+        <!-- Horario de Funcionamento -->
+        <section class="fade-in">
+            <h3>Horario de Funcionamento</h3>
+            <table class="table table-striped mt-3">
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Horario</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda a Sexta</td>
+                        <td>8h as 18h</td>
+                    </tr>
+                    <tr>
+                        <td>Sabado</td>
+                        <td>8h as 14h</td>
+                    </tr>
+                    <tr>
+                        <td>Domingo</td>
+                        <td>Fechado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Depoimentos -->
+        <section class="fade-in">
+            <h3>O que nossos clientes dizem</h3>
+            <div class="row mt-3">
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="card-text">"Excelente atendimento! Meu cachorro sempre volta feliz e cheiroso. Recomendo!"</p>
+                            <p class="text-muted mb-0"><small>- Maria Silva</small></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="card-text">"O servico de tele-busca e maravilhoso! Muito pratico e os profissionais sao super cuidadosos."</p>
+                            <p class="text-muted mb-0"><small>- Joao Santos</small></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="card-text">"Produtos de otima qualidade e precos justos. Meu gato adora a racao daqui!"</p>
+                            <p class="text-muted mb-0"><small>- Ana Costa</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
+    <!-- Footer -->
     <footer>
-        <hr>
-        <p>PetShop Amigo Fiel - CNPJ: 12.345.678/0001-90</p>
-        <p>Endereco: Rua dos Pets, 123 - Bairro Centro - Cidade/UF - CEP: 12345-678</p>
-        <p>Telefone: (11) 1234-5678 | E-mail: contato@petshopamigofiel.com.br</p>
-        <p>Copyright 2025 PetShop Amigo Fiel. Todos os direitos reservados.</p>
-        <nav>
-            <a href="index.html">Inicio</a> |
-            <a href="acessorios.html">Acessorios</a> |
-            <a href="racoes.html">Racoes</a> |
-            <a href="higiene.html">Higiene</a> |
-            <a href="servicos.html">Servicos</a> |
-            <a href="contato.html">Contato</a>
-        </nav>
+        <div class="container">
+            <hr>
+            <p>PetShop Amigo Fiel - CNPJ: 12.345.678/0001-90</p>
+            <p>Endereco: Rua dos Pets, 123 - Bairro Centro - Cidade/UF - CEP: 12345-678</p>
+            <p>Telefone: (11) 1234-5678 | E-mail: contato@petshopamigofiel.com.br</p>
+            <p>Copyright 2025 PetShop Amigo Fiel. Todos os direitos reservados.</p>
+            <nav>
+                <a href="index.html">Inicio</a> |
+                <a href="acessorios.html">Acessorios</a> |
+                <a href="racoes.html">Racoes</a> |
+                <a href="higiene.html">Higiene</a> |
+                <a href="servicos.html">Servicos</a> |
+                <a href="cadastro.html">Cadastro</a> |
+                <a href="agendamento.html">Agendamento</a> |
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
     </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript Customizado -->
+    <script src="js/script.js"></script>
+
 </body>
 </html>

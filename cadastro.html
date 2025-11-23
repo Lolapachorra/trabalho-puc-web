@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - PetShop Amigo Fiel</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>PetShop Amigo Fiel</h1>
+            <p>Cuidando do seu pet com amor e carinho!</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="acessorios.html">Acessorios</a></li>
+                    <li><a href="racoes.html">Racoes</a></li>
+                    <li><a href="higiene.html">Higiene e Limpeza</a></li>
+                    <li><a href="servicos.html">Servicos</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="agendamento.html">Agendamento</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h2>Cadastro de Cliente e Pet</h2>
+
+        <p class="lead">Preencha o formulario abaixo para se cadastrar em nosso sistema e aproveitar todos os nossos servicos!</p>
+
+        <!-- Formulario de Cadastro -->
+        <div class="form-container mt-4">
+            <form id="form-cadastro" novalidate>
+
+                <!-- Secao 1: Dados do Cliente -->
+                <h3 class="text-primary mb-3">Dados do Cliente</h3>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="nome-cliente" class="form-label">Nome Completo *</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="nome-cliente"
+                            name="nome-cliente"
+                            placeholder="Digite seu nome completo"
+                            required
+                            minlength="3">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="cpf" class="form-label">CPF *</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="cpf"
+                            name="cpf"
+                            placeholder="000.000.000-00"
+                            required
+                            maxlength="14">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">Email *</label>
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="email"
+                            name="email"
+                            placeholder="seuemail@exemplo.com"
+                            required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="telefone" class="form-label">Telefone *</label>
+                        <input
+                            type="tel"
+                            class="form-control"
+                            id="telefone"
+                            name="telefone"
+                            placeholder="(00) 00000-0000"
+                            required
+                            maxlength="15">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-12">
+                        <label class="form-label">Sexo *</label>
+                        <div>
+                            <div class="form-check form-check-inline">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    name="sexo"
+                                    id="sexo-masculino"
+                                    value="masculino"
+                                    required>
+                                <label class="form-check-label" for="sexo-masculino">
+                                    Masculino
+                                </label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    name="sexo"
+                                    id="sexo-feminino"
+                                    value="feminino">
+                                <label class="form-check-label" for="sexo-feminino">
+                                    Feminino
+                                </label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input
+                                    class="form-check-input"
+                                    type="radio"
+                                    name="sexo"
+                                    id="sexo-outro"
+                                    value="outro">
+                                <label class="form-check-label" for="sexo-outro">
+                                    Outro
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-8">
+                        <label for="endereco" class="form-label">Endereco</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="endereco"
+                            name="endereco"
+                            placeholder="Rua, numero, complemento">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="cep" class="form-label">CEP</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="cep"
+                            name="cep"
+                            placeholder="00000-000"
+                            maxlength="9">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-8">
+                        <label for="cidade" class="form-label">Cidade</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="cidade"
+                            name="cidade"
+                            placeholder="Nome da cidade">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="estado" class="form-label">Estado</label>
+                        <select class="form-select" id="estado" name="estado">
+                            <option value="">Selecione...</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="AP">Amapa</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceara</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espirito Santo</option>
+                            <option value="GO">Goias</option>
+                            <option value="MA">Maranhao</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Para</option>
+                            <option value="PB">Paraiba</option>
+                            <option value="PR">Parana</option>
+                            <option value="PE">Pernambuco</option>
+                            <option value="PI">Piaui</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondonia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">Sao Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+                    </div>
+                </div>
+
+                <hr class="my-4">
+
+                <!-- Secao 2: Dados do Pet -->
+                <h3 class="text-primary mb-3">Dados do Pet</h3>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="nome-pet" class="form-label">Nome do Pet *</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="nome-pet"
+                            name="nome-pet"
+                            placeholder="Digite o nome do seu pet"
+                            required
+                            minlength="2">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="tipo-pet" class="form-label">Tipo de Animal *</label>
+                        <select class="form-select" id="tipo-pet" name="tipo-pet" required>
+                            <option value="">Selecione...</option>
+                            <option value="cao">Cao</option>
+                            <option value="gato">Gato</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="raca-pet" class="form-label">Raca do Pet</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="raca-pet"
+                            name="raca-pet"
+                            placeholder="Ex: Labrador, Siames, SRD...">
+                    </div>
+
+                    <div class="col-md-3">
+                        <label for="idade-pet" class="form-label">Idade (anos) *</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="idade-pet"
+                            name="idade-pet"
+                            min="0"
+                            max="30"
+                            placeholder="0"
+                            required>
+                    </div>
+
+                    <div class="col-md-3">
+                        <label for="porte-pet" class="form-label">Porte *</label>
+                        <select class="form-select" id="porte-pet" name="porte-pet" required>
+                            <option value="">Selecione...</option>
+                            <option value="pequeno">Pequeno</option>
+                            <option value="medio">Medio</option>
+                            <option value="grande">Grande</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-12">
+                        <label class="form-label">Cuidados especiais (selecione se houver):</label>
+                        <div>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="cuidado-alergia"
+                                    name="cuidados"
+                                    value="alergia">
+                                <label class="form-check-label" for="cuidado-alergia">
+                                    Alergia a produtos
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="cuidado-medicacao"
+                                    name="cuidados"
+                                    value="medicacao">
+                                <label class="form-check-label" for="cuidado-medicacao">
+                                    Requer medicacao
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="cuidado-comportamento"
+                                    name="cuidados"
+                                    value="comportamento">
+                                <label class="form-check-label" for="cuidado-comportamento">
+                                    Comportamento agressivo
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="cuidado-idoso"
+                                    name="cuidados"
+                                    value="idoso">
+                                <label class="form-check-label" for="cuidado-idoso">
+                                    Pet idoso
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-12">
+                        <label for="observacoes" class="form-label">Observacoes adicionais</label>
+                        <textarea
+                            class="form-control"
+                            id="observacoes"
+                            name="observacoes"
+                            rows="3"
+                            placeholder="Alguma informacao adicional que devemos saber sobre seu pet?"></textarea>
+                    </div>
+                </div>
+
+                <hr class="my-4">
+
+                <!-- Botoes -->
+                <div class="d-flex justify-content-between">
+                    <button type="reset" class="btn btn-warning">
+                        Limpar Formulario
+                    </button>
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        Cadastrar
+                    </button>
+                </div>
+
+                <p class="text-muted mt-3 text-center">
+                    <small>* Campos obrigatorios</small>
+                </p>
+
+            </form>
+        </div>
+
+        <!-- Mensagem de ajuda -->
+        <div class="alert alert-info mt-4">
+            <h5>Por que se cadastrar?</h5>
+            <ul class="mb-0">
+                <li>Agendamento mais rapido de servicos</li>
+                <li>Historico de atendimentos do seu pet</li>
+                <li>Receba promocoes e novidades por email</li>
+                <li>Acesso a area exclusiva de clientes</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <hr>
+            <p>PetShop Amigo Fiel - CNPJ: 12.345.678/0001-90</p>
+            <p>Endereco: Rua dos Pets, 123 - Bairro Centro - Cidade/UF - CEP: 12345-678</p>
+            <p>Telefone: (11) 1234-5678 | E-mail: contato@petshopamigofiel.com.br</p>
+            <p>Copyright 2025 PetShop Amigo Fiel. Todos os direitos reservados.</p>
+            <nav>
+                <a href="index.html">Inicio</a> |
+                <a href="acessorios.html">Acessorios</a> |
+                <a href="racoes.html">Racoes</a> |
+                <a href="higiene.html">Higiene</a> |
+                <a href="servicos.html">Servicos</a> |
+                <a href="cadastro.html">Cadastro</a> |
+                <a href="agendamento.html">Agendamento</a> |
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript Customizado -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
